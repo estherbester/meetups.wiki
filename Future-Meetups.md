@@ -1,8 +1,6 @@
 Upcoming 
 --------
 
-April: Media Temple (Culver City). Topics: Django ORM, Swagger
+June: Santa Monica, CA (confirmed). Topics: py.test
 
-May: Venice, CA (tentative). Topics: 
-
-June: Santa Monica, CA (tentative
+July: Playa Vista, CA (tentative)
